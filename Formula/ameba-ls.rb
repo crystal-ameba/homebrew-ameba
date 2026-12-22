@@ -22,4 +22,8 @@ class AmebaLs < Formula
 
     ohai "Thanks for using Ameba. Happy linting 🐞"
   end
+
+  test do
+    assert_match(/(\d+)\.(\d+)\.(\d+)/, shell_output("#{bin}/ameba-ls --version"))
+  end
 end
