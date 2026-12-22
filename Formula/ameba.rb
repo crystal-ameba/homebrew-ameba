@@ -2,8 +2,8 @@ class Ameba < Formula
   desc "Static code analysis tool for Crystal"
   homepage "https://github.com/crystal-ameba/ameba"
 
-  url "https://github.com/crystal-ameba/ameba/archive/refs/tags/v1.7.0.tar.gz"
-  sha256 "b4bc22946285befd1571dfadff78e258180e10e7912fb7a91af53f6896c5e512"
+  url "https://github.com/crystal-ameba/ameba/archive/refs/tags/v1.7.1.tar.gz"
+  sha256 "fef299681b56c24b49af3923b32c31770b06ec81b2fc61940f287c263e5f3656"
 
   license "MIT"
   head "https://github.com/crystal-ameba/ameba.git", branch: "master"
